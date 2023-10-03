@@ -1,6 +1,6 @@
 
-# INTRODUCTION TO Team I2
-## Meet the members of team I2 
+# INTRODUCING TEAM I2
+## Meet the members of team I2:-
 
 
 |Sl.no|Name|Roll.no|Image|
