@@ -1,6 +1,7 @@
 
 # INTRODUCING TEAM I2
-## Meet the members of team I2:-
+## Team I2
+~MENTORED BY 
 
 
 |Sl.no|Name|Roll.no|Image|
