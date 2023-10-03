@@ -1,7 +1,7 @@
 
 # INTRODUCING TEAM I2
-## Team I2
-~MENTORED BY 
+## TEAM I2
+### ~mentored by Sandeep Kudal sir.
 
 
 |Sl.no|Name|Roll.no|Image|
