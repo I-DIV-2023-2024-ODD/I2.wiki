@@ -9,10 +9,10 @@
 
 Power consumption = 19 W
 
-Total Usage in a day = 19.5 W x 5 h = 95 Wh = 0.095 Kwh
+Total Usage in a day = 19.2 W x 5 h = 96 Wh = 0.096 Kwh
 
-Yearly Usage = 0.095 Kwh x 300 days = 28.5 Kwh
+Yearly Usage = 0.096 Kwh x 300 days = 28.8 Kwh
 
-Yearly Money spent = 28.5 Kwh x Rs 6 = Rs 171
+Yearly Money spent = 28.8 Kwh x Rs 6 = Rs 172
 
-*Carbon Emission by trash compressor =  28.5 kWh × 0.85 kgCO₂/kWh = 24.23 kg of CO₂
+*Carbon Emission by trash compressor =  28.8 kWh × 0.85 kgCO₂/kWh = 24.48 kg of CO₂
