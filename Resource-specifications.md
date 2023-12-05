@@ -25,7 +25,7 @@ Total Torque = 5.66kgcm x 1.5 = 8.49kgcm
 
 By comparing the Torque to the RPM motor chart , we get
 
-## Motor should be of 10 RPM
+## Motor should be of 60 RPM
 
 # Adapter Selection
 ### Components
