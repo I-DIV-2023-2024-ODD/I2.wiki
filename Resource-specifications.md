@@ -7,7 +7,7 @@ Mass of components
 
 m1=0.200kg (Mass of compressor)
 
-m2=0.100kg (four bar chain)
+m2=0.100kg (mass of four bar chain)
 
 m3=0.215kg (Mass of DC motor)
 
@@ -21,7 +21,7 @@ Torque(T)=F x r = 1.415 Kg x 4cm = 5.66 Kgcm
 
 Safety Factor=1.5 
 
-Total Torque = 5.66 kgcm x 1.5 = 8.49kgcm
+Total Torque = 5.66kgcm x 1.5 = 8.49kgcm
 
 By comparing the Torque to the RPM motor chart , we get
 
