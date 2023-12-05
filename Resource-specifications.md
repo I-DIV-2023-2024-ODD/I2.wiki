@@ -11,7 +11,7 @@ m2=0.100kg (four bar chain)
 
 m3=0.215kg (Mass of DC motor)
 
-m4=0.900kg (Mass of metals)
+m4=0.900kg ( mass of foam seat)
 
 *As in our Model Force is Vertical Force*
 
